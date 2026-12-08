@@ -25,4 +25,4 @@ map_data = pd.DataFrame(data)
 st.map(map_data)
 
 image = Image.open('金持ち.png')
-st.image(image.width=400)
+st.image(image,width=400)
